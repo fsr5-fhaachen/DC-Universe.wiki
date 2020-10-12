@@ -27,3 +27,29 @@ An example for the extension `general` is `general.json`:
 ```
 
 ## Extension file
+The extension file is the heart of every event and provides the functions.  The extention file for a new extension is placed in the directory `/extensions/` and is named after the name of the extension. The file extension is `.py`.
+
+Each extension file must contain at least the following:
+
+example.py
+```PYTHON
+import discord
+
+from discord.ext import commands
+
+class Example(commands.Cog, name='Example'):
+    def __init__(self, bot):
+        self.bot = bot
+    
+    ####################################
+    # PLACE HERE YOUR CODE             #
+    ####################################
+
+def setup(bot):
+    bot.add_cog(Example(bot))
+```
+
+Remember to replace the 'Example' (used three times in the example) with the name of the extension (in Capitalized Case).
+
+
+Everything else can be found here in the developer documentation of discord.py. We recommend the additional entries for commands, extensions and cogs in the documentation.
