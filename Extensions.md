@@ -42,7 +42,7 @@ class Example(commands.Cog, name='Example'):
         self.bot = bot
     
     ####################################
-    # PLACE HERE YOUR CODE             #
+    # PLACE YOUR CODE HERE             #
     ####################################
 
 def setup(bot):
