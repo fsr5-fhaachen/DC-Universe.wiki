@@ -38,7 +38,7 @@ Since we do not want to worry about migrations, alembic will do this for us.
 If it is a new model, we have to inform alembic about it first. For this we go to the file `/alembic/env.py` (make sure that you don't have an automatic sorting in your IDE).
 
 After line 29 we add the following code:
-``PYTHON
+```PYTHON
 from models.example import Example
 ```
 
